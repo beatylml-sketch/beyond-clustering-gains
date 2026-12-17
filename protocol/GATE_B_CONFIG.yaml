@@ -1,0 +1,202 @@
+{
+  "status": "FROZEN_APPROVED",
+  "study": "Experiment 2-A2-1 / V1.1",
+  "upstream_commit": "ab70f84949d9b49d72a146eaac470b78036934d5",
+  "data": {
+    "strict": {
+      "train": {
+        "full_pairs": 341706,
+        "strict_pairs": 326011,
+        "strict_positive": 14325,
+        "strict_negative": 311686,
+        "strict_pair_id_label_sha256": "3019881899453ea451f9aceb0d5f24b5f21e5a11959ada9b9a902c33705781ba"
+      },
+      "dev": {
+        "full_pairs": 100784,
+        "strict_pairs": 96099,
+        "strict_positive": 5569,
+        "strict_negative": 90530,
+        "strict_pair_id_label_sha256": "414080e11667c389994a9fa734fb6ac4e86c2c10e8f5775eff8088a28511f86f"
+      },
+      "test": {
+        "full_pairs": 93878,
+        "strict_pairs": 83127,
+        "strict_positive": 6053,
+        "strict_negative": 77074,
+        "strict_pair_id_label_sha256": "f1a82ad92bd62f714e34b12ba3dc8d5d1c4b776af8560708c490047acf33ae4f"
+      }
+    },
+    "document_pool": "observed_document_inventory in frozen VISUAL_RESOURCE_MANIFEST.jsonl",
+    "pooling": "mean frozen image CLS then L2; empty to zero, source tags retained, no candidate or source edits",
+    "source_sha256": {
+      "experiments/multimodal_ecbplus/baseline_gate_v2/common.py": "f473e7c4feb5c395124ac01743da7723f87eb1a205c1a41f9bd8089ce686e889",
+      "experiments/multimodal_ecbplus/baseline_gate_v2/train.py": "834bc624f63d530ea4d85bc197d89d0a55a8e4ebeac519f6d5539256c553f2c0",
+      "experiments/multimodal_ecbplus/baseline_gate_v2/protocol.json": "7413aff8044e66d8e96cf7acc6f64d80337220a74f737afd2de1e33018c07b07",
+      "experiments/multimodal_ecbplus/src/evaluation.py": "e56440733e225c295151a85af1c5a6606e09d583eca8d03cc517e78b6ea5ded9",
+      "experiments/multimodal_ecbplus/manifests/public_mentions.jsonl": "b7a15b260196d18bac8608f4fe72287908f0eaf92d3e802ab3bb350877117058",
+      "experiments/multimodal_ecbplus/baseline_gate_v2/data/train.npz": "4b79ac71a544f108d3847db44a6009ded57c5b93057320fc7505bb969ad54f6a",
+      "experiments/multimodal_ecbplus/baseline_gate_v2/data/dev.npz": "2f5ec1ee573b8015ff3da86f7f007886e5358743f97e6cb0d3a95f3c38a7ccc8",
+      "experiments/multimodal_ecbplus/baseline_gate_v2/data/test.npz": "97212547a581a7dc9cb945494d634367c77e2d4eac697169c065cc79222bcaaa",
+      "experiments/multimodal_ecbplus/baseline_gate_v2/hardness_lock.json": "cd619f730af9c9c3d8722669d8d0026d6fc05189d8eafcbdc8aac0608ab0918e",
+      "experiments/multimodal_ecbplus/baseline_gate_v2/data/dev_hardness_scores.npy": "b45c5104f376d778d7c7332d963b5292f7df049f5261aba4d390fd18349dca3d",
+      "experiments/multimodal_ecbplus/assets/e5_20261102T030002037658Z/embeddings.npy": "9af9a0a6f7f373845f4f2abb8c16bb3356dc801402c88f003aff793d1c7ca450",
+      "experiments/multimodal_ecbplus/assets/e5_20261102T030002037658Z/mention_ids.json": "c3dadc7995cabbb09cd3430230c759ccb25b7c6606428e0ea0a676be730bc252",
+      "experiments/multimodal_ecbplus/assets/vision_20261102T031126741264Z/image_paths.json": "8a9d8727fce0f2316d5204864a0a51950c150a3e34fdeb9f50c5483bc088cd95",
+      "experiments/multimodal_ecbplus/assets/vision_20261102T031126741264Z/image_raw.npy": "2031879112c9c5c97d94d172c5ed57f163f7beb436e2c757b048486ef41d28ab",
+      "experiments/multimodal_ecbplus/assets/vision_20261102T031126741264Z/mention_ids.json": "c3dadc7995cabbb09cd3430230c759ccb25b7c6606428e0ea0a676be730bc252"
+    },
+    "audit_sha256": {
+      "V11_PROTOCOL_SOURCE.md": "490696f972abd7a9c080cf3f3545ba0a4164ed1318b554614d4df8e39ed99955",
+      "GATE_A_REPORT.md": "9eab1ffedaabdd1a79e77b1571f17261d3e0ed1f2a8a748bbd9307f7a23f8637",
+      "DATA_CONTRACT_AUDIT.md": "17f73742494e2dd100f592efa0c957eae26599696e777b34be5e0c82853eb67d",
+      "EVIDENCE_MANIFEST.json": "fd36e3f1ae3045d685675566eaffad8df069f4bf923a402a29130d2007f43a66",
+      "VISUAL_RESOURCE_MANIFEST.jsonl": "d8dd948e806a840b3b2e31ec30ad3134f9904e2a0b9f1f1c115259d4817f479e"
+    }
+  },
+  "input": {
+    "text_dim": 768,
+    "vision_dim": 768,
+    "stats_order": [
+      "pool_count",
+      "empty",
+      "real_count",
+      "synthetic_count",
+      "unknown_count"
+    ],
+    "arms": {
+      "T": {
+        "vision": "masked",
+        "stats": []
+      },
+      "TV-O": {
+        "vision": "observed",
+        "stats": [
+          0,
+          1,
+          2,
+          3,
+          4
+        ]
+      },
+      "TV-M": {
+        "vision": "masked",
+        "stats": [
+          0,
+          1
+        ]
+      },
+      "TV-S": {
+        "vision": "masked",
+        "stats": [
+          0,
+          1,
+          2,
+          3,
+          4
+        ]
+      }
+    },
+    "shuffle": {
+      "TV-S": "not applicable: statistics-only under V1.1",
+      "TV-P": "disabled; proposed separately, no data construction"
+    }
+  },
+  "model": {
+    "pair_dim": 6164,
+    "hidden": 64,
+    "params": 394625,
+    "implementation": "V2 common.make_model(6164,mlp)",
+    "variable_slot_upper": {
+      "T": 3072,
+      "TV-O": 6164,
+      "TV-M": 3080,
+      "TV-S": 3092
+    }
+  },
+  "training": {
+    "seeds": [
+      42,
+      123,
+      2026,
+      3407,
+      5678
+    ],
+    "optimizer": "AdamW",
+    "lr": 0.001,
+    "weight_decay": 0.0001,
+    "batch": 1024,
+    "epochs": 40,
+    "patience": 7,
+    "min_ap_delta": 0.0001,
+    "threads": 4,
+    "loss": "BCEWithLogitsLoss(pos_weight=train_neg/train_pos)",
+    "early_stopping": "synchronize paired-arm stop; all four run through the same terminal epoch within each seed",
+    "checkpoint": "first epoch; update only on greater strict dev AP by > minimum delta, retain older on ties",
+    "batch_order": "PCG64 SeedSequence([seed, epoch]); one common permutation and independent Bernoulli(0.5) endpoint swap per row position; every strict train pair once per arm each complete epoch",
+    "positive_weight": "strict actual train negative / positive = 311686 / 14325 for each formal arm"
+  },
+  "random_process": {
+    "same_seed_initialization": true,
+    "same_epoch_order_and_endpoint_swaps": true,
+    "deterministic_cpu": true,
+    "numpy": "default_rng(PCG64)",
+    "arm_order": [
+      "T",
+      "TV-O",
+      "TV-M",
+      "TV-S"
+    ],
+    "save": [
+      "input and config hashes",
+      "initial state hash",
+      "epoch order/swap hash",
+      "checkpoint hash",
+      "candidate digest",
+      "versions",
+      "epoch history"
+    ]
+  },
+  "evaluation": {
+    "split": "dev",
+    "primary": "sklearn.average_precision_score",
+    "dev_fpr_limit": 0.1,
+    "bootstrap_draws": 10000,
+    "bootstrap_seed": 20261215,
+    "family_alpha": 0.05,
+    "comparisons": [
+      "T",
+      "TV-M",
+      "TV-S"
+    ],
+    "min_effect_pp": 1.0,
+    "test_access": "hash only; no score or decode",
+    "decision": {
+      "criterion_per_comparison": "delta_pp >= 1.00 and lower Bonferroni CI > 0",
+      "GO": "three criteria met",
+      "LIMITED GO": "one or two criteria met",
+      "NO-GO": "zero criteria met, conditional on a valid complete evaluation",
+      "INVALID": "failed experimental controls",
+      "BLOCKED": "environment or resource prevents completion"
+    },
+    "bootstrap_unit": "Dev Topic; one shared draw per replicate for all four arms and five fixed seeds",
+    "seed_aggregation": "average of within-seed differences; sample SD ddof=1 for seed descriptions"
+  },
+  "smoke": {
+    "train_rows": 2048,
+    "dev_rows": 2048,
+    "epochs": 1,
+    "seed": 42,
+    "stratification": "first 1024 positives and negatives by frozen order"
+  },
+  "approval": {
+    "required_status": "APPROVED",
+    "verify_config_sha256": true,
+    "approved_phase": [
+      "smoke",
+      "train",
+      "evaluate"
+    ],
+    "formal_requires_smoke_receipt": true,
+    "pass_2A2_0": "PASS_WEAK_DOCUMENT_DATA_CONTRACT"
+  }
+}

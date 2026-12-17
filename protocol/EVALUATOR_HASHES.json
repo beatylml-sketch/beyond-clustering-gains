@@ -1,0 +1,10 @@
+{
+  "experiments/multimodal_ecbplus/src/modern_baselines.py": "96c4840ef47f651a4f35f913e6b075ffb83f9c8b40562a732afdddfc40cd04d5",
+  "experiments/multimodal_ecbplus/src/evaluation.py": "e56440733e225c295151a85af1c5a6606e09d583eca8d03cc517e78b6ea5ded9",
+  "experiments/multimodal_ecbplus/src/protocol.py": "55ad12bab61c00b705914826f0abb2a6890d809b0df7028052bba1f3c4bc11b1",
+  "experiments/multimodal_ecbplus/scripts/acquisition_audit.py": "0c30e1df2f4c7bd3d67e0744fd064c62d4651f4e641c2d23122a51889dfe5912",
+  "experiments/b0_ecb/src/run.py": "b2d0f89fe572ea4e97d60ebbd36b6b67cc8f36510569e246bcae31ef134bb99f",
+  "experiments/a1_ecb/sources/coval/coval-master/coval/eval/evaluator.py": "bae143609c4648a6b68ac43266872a293794bc7c1c420abf7405eec5c07958ba",
+  "experiments/multimodal_ecbplus/baseline_gate_v2/common.py": "f473e7c4feb5c395124ac01743da7723f87eb1a205c1a41f9bd8089ce686e889",
+  "experiments/multimodal_ecbplus/baseline_gate_v2/train.py": "834bc624f63d530ea4d85bc197d89d0a55a8e4ebeac519f6d5539256c553f2c0"
+}

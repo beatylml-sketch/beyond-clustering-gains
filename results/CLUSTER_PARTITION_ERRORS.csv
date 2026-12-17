@@ -1,0 +1,5 @@
+﻿model,protocol,accepted_edges,wrong_edges,wrong_bridge_count,wrong_merge_pairs,wrong_split_pairs,merge_within_document_direct_wrong_edge,merge_within_document_transitive_only,merge_cross_document_direct_wrong_edge,merge_cross_document_transitive_only,split_within_document,split_cross_document
+B1+,full_edges,21839,19339,44,54301,2147,3645,2829,15694,32133,155,1992
+B1+,cross_edges_only,17980,15694,43,43816,2479,0,4834,15694,23288,195,2284
+B3c,full_edges,7122,6104,124,31858,3558,379,2884,5725,22870,292,3266
+B3c,cross_edges_only,6665,5725,124,31440,3561,0,3175,5725,22540,294,3267

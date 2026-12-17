@@ -1,0 +1,2 @@
+model,evidence_status,scope,n,positive,negative,precision,recall,pair_f1,average_precision,pr_auc,roc_auc,tp,fp,fn,tn,muc_f1,b3_f1,ceafe_f1,conll_f1,pair_threshold,clustering_threshold,pair_id_label_sha256,hard_positive_recall,hard_negative_fpr
+B0,VERIFIED_SCORE_LEVEL_ONLY,UPSTREAM_ORACLE_SELECTED,7788,,,,,,,,,,,,,0.9453993933265925,0.8949367220393963,0.917910561468943,0.9194155589449773,,,,,
